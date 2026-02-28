@@ -1,0 +1,7 @@
+{
+  "name": "Barra Express Marítimo",
+  "description": "App premium de transporte marítimo expresso entre Barra Olímpica e Píeres de Praia.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
